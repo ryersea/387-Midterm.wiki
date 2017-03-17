@@ -10,7 +10,7 @@
 
 * **Piezo Speaker** (Needed for the alarm to sound)
 
-* **LED ** (Lights up when motion is detected; it's good for a visual display of whether the sensor is working or not)
+* **LED** (Lights up when motion is detected; it's good for a visual display of whether the sensor is working or not)
 
 * **220 Ohm Resistor** (You don't want to burn out the LED)
 
