@@ -101,5 +101,7 @@ Basic Twitter Code:
 
 ## My modifications
 
+I changed many things in the above reference codes.  In the testing code for the PIR sensor, I changed the digitalread to an analog read for better results.  I also added a counter, code for an alarm through a piezo speaker, as well as incorporated a code for tweeting in the loop. I used the twitter code as a test to ensure that I could send a message through the arduino.  However, in my final code, I changed how the message was sent through twitter because I needed to concatenate the string with the integer value from the counter subtracting the buffer time of about 8 seconds.
+
 ## Code Explanation
 walk through each part of code
