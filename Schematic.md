@@ -7,3 +7,5 @@ I tweaked this setup to fit my project, as seen in the pictures below.  The powe
 
 ![Arduino Pin Connections](https://github.com/ryersea/387-Midterm/blob/master/PIN%20connections%20Arduino.JPG)
 
+![Wire Connections](https://github.com/ryersea/387-Midterm/blob/master/Wire%20Connections%20Breadboard.JPG)
+
