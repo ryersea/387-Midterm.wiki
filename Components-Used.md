@@ -10,7 +10,7 @@
 
 * **Piezo Speaker** (Needed for the alarm to sound)
 
-* **LED **(Lights up when motion is detected; it's good for a visual display of whether the sensor is working or not)
+* **LED ** (Lights up when motion is detected; it's good for a visual display of whether the sensor is working or not)
 
 * **220 Ohm Resistor** (You don't want to burn out the LED)
 
@@ -18,4 +18,4 @@
 
 * **About 5 Jumper Wires** (you need to connect everything together)
 
-* **A great attitude** (This project will require tweaking and trouble shooting and it's great to have for anything in life!)
+* **A great attitude** (This project will require tweaking and trouble shooting, plus it's great to have for anything you do in life!)
